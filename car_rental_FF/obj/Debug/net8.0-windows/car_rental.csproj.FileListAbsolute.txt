@@ -1,0 +1,17 @@
+C:\Users\Nihat\Desktop\C# projects\car_rental\bin\Debug\net8.0-windows\car_rental.exe
+C:\Users\Nihat\Desktop\C# projects\car_rental\bin\Debug\net8.0-windows\car_rental.deps.json
+C:\Users\Nihat\Desktop\C# projects\car_rental\bin\Debug\net8.0-windows\car_rental.runtimeconfig.json
+C:\Users\Nihat\Desktop\C# projects\car_rental\bin\Debug\net8.0-windows\car_rental.dll
+C:\Users\Nihat\Desktop\C# projects\car_rental\bin\Debug\net8.0-windows\car_rental.pdb
+C:\Users\Nihat\Desktop\C# projects\car_rental\obj\Debug\net8.0-windows\car_rental.Form1.resources
+C:\Users\Nihat\Desktop\C# projects\car_rental\obj\Debug\net8.0-windows\car_rental.Form2.resources
+C:\Users\Nihat\Desktop\C# projects\car_rental\obj\Debug\net8.0-windows\car_rental.csproj.GenerateResource.cache
+C:\Users\Nihat\Desktop\C# projects\car_rental\obj\Debug\net8.0-windows\car_rental.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Nihat\Desktop\C# projects\car_rental\obj\Debug\net8.0-windows\car_rental.AssemblyInfoInputs.cache
+C:\Users\Nihat\Desktop\C# projects\car_rental\obj\Debug\net8.0-windows\car_rental.AssemblyInfo.cs
+C:\Users\Nihat\Desktop\C# projects\car_rental\obj\Debug\net8.0-windows\car_rental.csproj.CoreCompileInputs.cache
+C:\Users\Nihat\Desktop\C# projects\car_rental\obj\Debug\net8.0-windows\car_rental.dll
+C:\Users\Nihat\Desktop\C# projects\car_rental\obj\Debug\net8.0-windows\refint\car_rental.dll
+C:\Users\Nihat\Desktop\C# projects\car_rental\obj\Debug\net8.0-windows\car_rental.pdb
+C:\Users\Nihat\Desktop\C# projects\car_rental\obj\Debug\net8.0-windows\car_rental.genruntimeconfig.cache
+C:\Users\Nihat\Desktop\C# projects\car_rental\obj\Debug\net8.0-windows\ref\car_rental.dll
